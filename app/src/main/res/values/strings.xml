@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">التنزيلات المباشرة</string>
+    <string name="notification_channel_name">تنزيلات الملفات</string>
+    <string name="notification_channel_desc">إشعارات تقدم واكتمال تنزيل الملفات المباشرة</string>
+</resources>
